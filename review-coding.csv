@@ -1,0 +1,41 @@
+review_id,date,platform,rating,review,primary_theme
+R01,2026-09-01,iPhone,5,Food is like home. The dal is perfect and the rotis are still soft at 1 pm.,Food and service (praise)
+R02,2026-09-02,Android,2,"Showed Rs 2,400 on the plan and charged Rs 2,850 at the end. Put the delivery fee and the deposit on the plan page.",Hidden fees
+R03,2026-09-13,Android,1,"No way to skip a day in the app? I have to call, and the number is always busy after 8 pm.",Skipping lunches
+R04,2026-09-18,Android,1,"The OTP never came on my number. Tried four times, then gave up.",Sign-up and login
+R05,2026-09-20,Android,5,Very tasty and not oily. My whole team is on DabbaDay now.,Food and service (praise)
+R06,2026-09-21,Android,2,Why do I need a password AND an OTP? I forget the password every time.,Sign-up and login
+R07,2026-09-22,iPhone,2,Missed the skip call by five minutes and the tiffin came to an empty office. Food wasted.,Skipping lunches
+R08,2026-09-23,Android,2,Delivery charges are hidden until payment. Not nice.,Hidden fees
+R09,2026-09-24,Android,3,Six plans with long descriptions. Just tell me veg or non-veg and the price.,Choosing a plan
+R10,2026-09-25,Android,5,Lunch arrives by 1 pm every day without fail. The steel tiffin is a nice touch.,Food and service (praise)
+R11,2026-09-27,iPhone,2,A Rs 150 deposit for the tiffin was a surprise. How do I get it back? Nobody could tell me.,Hidden fees
+R12,2026-09-29,Android,2,"Chose tomorrow as the start date and it said ""Date not available"" with no reason.",Start date and cut-off
+R13,2026-10-01,Android,4,Paneer on Fridays is the best. Good portions for the price.,Food and service (praise)
+R14,2026-10-03,Android,2,I travel a lot for work. Skipping lunches by phone call is so outdated.,Skipping lunches
+R15,2026-10-04,Android,3,The menu is a PDF that is impossible to read on a phone.,Choosing a plan
+R16,2026-10-08,Android,3,"Good food, but I could not change my office address without calling.",Account and address management
+R17,2026-10-09,iPhone,3,"Signed up in the end, but it took me 15 minutes. Too many steps.",Sign-up and login
+R18,2026-10-12,Android,2,The rider came at 2:15 pm twice this week. Lunch at 2:15 is not lunch.,Delivery reliability
+R19,2026-10-15,Android,5,"Excellent taste, like my mother's cooking. Five stars for the cooks.",Food and service (praise)
+R20,2026-10-16,Android,2,The total price shows only at the last step. I almost cancelled.,Hidden fees
+R21,2026-10-19,iPhone,1,Called three times to skip Diwali week. Waited 20 minutes each time.,Skipping lunches
+R22,2026-10-22,iPhone,5,"The Jain food is properly made, in a separate kitchen as promised. Thank you.",Food and service (praise)
+R23,2026-10-23,Android,2,"I wanted to try one meal before paying for a month. Not possible, so I went elsewhere.",Trial lunch
+R24,2026-10-28,iPhone,2,The app logged me out and I could not log in again without resetting my password.,Sign-up and login
+R25,2026-10-31,Android,3,Please add a calendar of delivered and skipped days. I never know how many lunches are left.,Lunch calendar
+R26,2026-11-02,iPhone,5,"Clean packaging, fresh food, polite riders.",Food and service (praise)
+R27,2026-11-03,Android,2,The delivery fee is Rs 300 a month extra. It should be part of the plan price.,Hidden fees
+R28,2026-11-06,Android,3,"I wanted to pay for my father's lunch too, but one account allows only one plan.",Account and address management
+R29,2026-11-08,iPhone,1,No confirmation after I skip by phone. Did they note it? The next day the tiffin came anyway.,Skipping lunches
+R30,2026-11-10,Android,5,The food is consistent. I have ordered for eight months.,Food and service (praise)
+R31,2026-11-11,Android,3,Could not understand Regular versus Large. Grams or the number of rotis would help.,Choosing a plan
+R32,2026-11-12,Android,2,"Orders close at 9 pm the day before, but this is written nowhere in the app.",Start date and cut-off
+R33,2026-11-13,iPhone,3,"Asked on chat for a trial lunch. They said monthly plans only. Sad, the food looks good.",Trial lunch
+R34,2026-11-14,Android,5,"Lunch reached at 12:40, hot and tasty. Great service.",Food and service (praise)
+R35,2026-11-21,Android,1,Hidden charges at checkout. Rs 450 extra is not small for people like me.,Hidden fees
+R36,2026-11-22,Android,2,"A skip button, please! Other lunch apps have one.",Skipping lunches
+R37,2026-11-23,Android,2,Making an account before I can see the plans is annoying. Let me see the food first.,Sign-up and login
+R38,2026-11-25,Android,2,"Riders are not allowed into our tech park after 1:30, so a late lunch goes back. Twice now.",Delivery reliability
+R39,2026-11-26,iPhone,3,"The food was great for a month, but I cancelled because skipping days was too much effort.",Skipping lunches
+R40,2026-11-30,iPhone,4,"Paid for a month without a trial. Lucky the food was good, but I was nervous.",Trial lunch
